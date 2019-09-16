@@ -1,6 +1,6 @@
 Welcome to the TweetParser wiki!
 
-# TweetParser
+# **TweetParser**
         ## Speak your mind!
         A simple application yet powerful tool for people to express their ideas
 ### Main Features 
